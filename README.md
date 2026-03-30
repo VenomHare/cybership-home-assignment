@@ -15,6 +15,11 @@ additional carriers, which makes me think of using Base Classes and Implemented 
 
 This is the Initial Plan, but it can change according to requirements
 
+## Setup Instructions
+- Clone the Repository `git clone https://github.com/VenomHare/cybership-home-assignment`
+- Install Dependenicies `bun install` or `npm install`
+- Run Tests `bun test` or `npm run test`
+
 ## Files
 1. `/core/auth.ts` - contains Auth Classes for derving/caching client-credentials
 2. `/core/error.ts` - contains custom error classes for Error Handling
